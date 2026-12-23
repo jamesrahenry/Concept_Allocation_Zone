@@ -4,7 +4,7 @@
 
 *James Henry — March 2026 (README updated December 2026)*
 
-> **Current version:** [arXiv:2605.24856](https://arxiv.org/abs/2605.24856) v2. It withdraws several earlier claims. `CAZ_Framework.md` in this repo is an earlier draft; where they differ, v2 is authoritative.
+> **Current version:** [arXiv:2605.24856](https://arxiv.org/abs/2605.24856) v2. It withdraws several earlier claims.
 
 > **Note:** This repository was previously named *Concept Assembly Zone*. The rename reflects a terminology clarification: CAZes are layer-level **allocation events** — the model allocates geometric directions to serve concepts — not a sequential assembly process. The CAZ acronym is unchanged. The old repo ([Concept_Assembly_Zone](https://github.com/jamesrahenry/Concept_Assembly_Zone)) redirects here.
 
@@ -61,7 +61,7 @@ None is confirmed. The [validation paper](https://doi.org/10.5281/zenodo.2201691
 
 | File | Description |
 |---|---|
-| [`CAZ_Framework.md`](CAZ_Framework.md) | Full paper — theory, metrics, predictions, related work, proof of concept |
+| [`CAZ_Framework.md`](CAZ_Framework.md) | Pointer to the current paper and the pre-specified predictions |
 | [`viz_caz_framework_figures.py`](viz_caz_framework_figures.py) | Script to generate all paper figures |
 | [`figures/`](figures/) | Generated figures (PNG) |
 
